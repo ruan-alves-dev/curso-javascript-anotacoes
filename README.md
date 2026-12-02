@@ -5,7 +5,7 @@ Repositório dedicado à documentação dos meus estudos, exercícios práticos 
 ## Objetivo
 Consolidar os conceitos fundamentais e modernos da linguagem JavaScript por meio da prática constante, mantendo um histórico claro do que foi aprendido e implementado.
 
-## 🧠 Conhecimentos e Tópicos Registrados
+## Conhecimentos e Tópicos Registrados
 - [ ] Fundamentos da linguagem (variáveis `var`, `let` e `const`, tipos primitivos, operadores e coerção de tipos)
 - [ ] Estruturas de controle e repetição (`if/else`, `switch`, `for`, `while`, `for...of`, `for...in`)
 - [ ] Funções (declaração, expressões, *arrow functions*, escopo, *closures* e parâmetros)
