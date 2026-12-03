@@ -12,5 +12,7 @@ const num2 = prompt("Digite um número");
  
 result = Number(num1) + Number(num2);
 
-alert('result')
+alert(`resultado${result}`);
 
+const nome = prompt('Digite seu nome:')
+document.body.innerHTML =

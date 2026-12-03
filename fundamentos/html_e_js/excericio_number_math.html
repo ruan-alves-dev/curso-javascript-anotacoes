@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício number e Math</title>
+</head>
+
+<body>
+    <h1>O seu número é <span id="num">0</span>
+    </h1>
+    <div id="texto">
+    </div>
+    <script>
+        const  pergunta = Number(prompt("Digite seu número: "));
+        const numTitulo = document.getElementById('num');
+        const  texto = document.getElementById('texto');
+
+        numTitulo.innerHTML = pergunta;
+        texto.innerHTML = `<p>Seu número - 2 é ${pergunta - 2}</p>`;
+    </script>
+</body>
+
+</html>
